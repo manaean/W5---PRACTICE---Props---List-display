@@ -7,6 +7,8 @@ function Card({ item }) {
       <h3>{item.name}</h3>
       <p>{item.department}</p>
       <p><i>{item.position}</i></p>
+      <p className="expiration">
+        Expiration: {item.expirationDate}
     </div>
   );
 }
